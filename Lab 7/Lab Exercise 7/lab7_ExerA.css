@@ -1,0 +1,266 @@
+
+/* GENERAL PAGE STYLING */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f8f4;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* FIXED VERTICAL SIDE NAVIGATION */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100%;
+    background-color: #1b5e20;
+    padding-top: 20px;
+    z-index: 1000;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #4caf50;
+    padding-left: 30px;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    margin-left: 200px;
+    padding: 0;
+}
+
+/* BANNER */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* BANNER TEXT */
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    width: 85%;
+    background-color: transparent;
+    padding: 10px 20px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.banner-text h1 {
+    font-size: 36px;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 40px 30px;
+    min-height: 200px;
+}
+
+.section h2 {
+    color: #1b5e20;
+    border-bottom: 2px solid #4caf50;
+    padding-bottom: 10px;
+}
+
+#about {
+    background-color: white;
+}
+
+#activities {
+    background-color: #e8f5e9;
+}
+
+#registration {
+    background-color: white;
+}
+
+#faq {
+    background-color: #e8f5e9;
+}
+
+/* SLIDESHOW */
+.slideshow-container {
+    position: relative;
+    max-width: 800px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.slide-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+/* REGISTRATION PROGRESS */
+.progress-container {
+    max-width: 600px;
+    background-color: #f1f1f1;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.progress-background {
+    width: 100%;
+    height: 25px;
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#bar {
+    background-color: #4caf50;
+    height: 100%;
+    width: 0%;
+    transition: width 0.4s ease;
+}
+
+#progress-text {
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+/* BUTTONS */
+button {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px 5px 0 0;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* FAQ */
+.faq-item {
+    margin-bottom: 10px;
+}
+
+.collapsible {
+    width: 100%;
+    text-align: left;
+    background-color: #2e7d32;
+    font-size: 16px;
+    margin: 0;
+    border-radius: 5px;
+}
+
+.content {
+    display: none;
+    padding: 15px;
+    background-color: white;
+    border-radius: 0 0 5px 5px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        width: 150px;
+    }
+
+    .main-content {
+        margin-left: 150px;
+    }
+
+    .banner-text h1 {
+        font-size: 24px;
+    }
+
+    .slide img {
+        height: 250px;
+    }
+
+    .section {
+        padding: 25px 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .sidebar {
+        width: 110px;
+    }
+
+    .sidebar h2 {
+        font-size: 16px;
+    }
+
+    .sidebar a {
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+
+    .main-content {
+        margin-left: 110px;
+    }
+
+    .banner-text h1 {
+        font-size: 20px;
+    }
+}

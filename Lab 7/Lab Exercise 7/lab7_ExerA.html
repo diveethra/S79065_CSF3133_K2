@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+
+    <!-- External JavaScript file -->
+    <script src="lab7_ExerA.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ORIGINAL ERRORS AND CORRECTIONS:
+         Error 1 (Original CSS line 8):
+         Banner position was static. Changed to relative.
+
+         Error 2 (Original CSS line 10):
+         Banner text positioning depended on the banner container.
+         Corrected using relative positioning on the banner.
+
+         Error 3 (Original JavaScript line 38):
+         Used class name "slides" instead of "slide".
+
+         Error 4 (Original JavaScript line 45):
+         Incorrect slideshow array index. Corrected using zero-based indexing.
+
+         Error 5 (Original JavaScript line 51):
+         Used ID "Join" instead of "join". IDs are case-sensitive.
+
+         Error 6:
+         Progress bar did not have a reset function or percentage display.
+
+         Error 7:
+         Join button was not disabled when registration reached 100%.
+
+         Error 8:
+         FAQ used only one panel instead of independent FAQ panels.
+    -->
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="sidebar">
+        <h2>EcoKampus</h2>
+
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#activities">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- MAIN PAGE CONTENT -->
+    <main class="main-content">
+
+        <!-- SECTION 1: BANNER -->
+        <section id="home">
+
+            <div class="banner">
+
+                <img src="banner.jpg"
+                     alt="Students cleaning the beach">
+
+                <div class="banner-text">
+                    <h1>EcoKampus Volunteer Day</h1>
+                    <p>Make a Difference, Protect Our Planet!</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 2: ABOUT US -->
+        <section id="about" class="section">
+
+            <h2>About EcoKampus</h2>
+
+            <p>
+                Welcome to EcoKampus Volunteer Day!
+                Join our university community in protecting
+                the environment and creating a cleaner,
+                greener future.
+            </p>
+
+            <p>
+                Our mission is to encourage students to
+                participate in environmental activities
+                and develop awareness about sustainability.
+            </p>
+
+        </section>
+
+        <!-- SECTION 3: AUTOMATIC IMAGE SLIDESHOW -->
+        <section id="activities" class="section">
+
+            <h2>Our Volunteer Activities</h2>
+
+            <div class="slideshow-container">
+
+                <div class="slide">
+                    <img src="photo1.jpg"
+                         alt="Beach clean-up activity">
+                    <div class="slide-caption">
+                        Beach Clean-up
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo2.jpg"
+                         alt="Tree planting activity">
+                    <div class="slide-caption">
+                        Tree Planting
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="photo3.jpg"
+                         alt="Recycling activity">
+                    <div class="slide-caption">
+                        Recycling Booth
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 4: VOLUNTEER REGISTRATION -->
+        <section id="registration" class="section">
+
+            <h2>Volunteer Registration</h2>
+
+            <p>
+                Help us make our campus and community
+                a better place. Register to become a volunteer!
+            </p>
+
+            <div class="progress-container">
+
+                <h3>Registration Progress</h3>
+
+                <!-- Progress percentage text -->
+                <p id="progress-text">0% Registered</p>
+
+                <!-- Progress bar -->
+                <div class="progress-background">
+                    <div id="bar"></div>
+                </div>
+
+                <!-- Registration status -->
+                <p id="registration-message">
+                    Registration is open!
+                </p>
+
+                <!-- Registration buttons -->
+                <button id="join" type="button">
+                    Join as Volunteer
+                </button>
+
+                <button id="reset" type="button">
+                    Reset
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 5: FREQUENTLY ASKED QUESTIONS -->
+        <section id="faq" class="section">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <!-- FAQ Question 1 -->
+            <div class="faq-item">
+
+                <button class="collapsible" type="button"
+                        aria-expanded="false">
+                    Who can join?
+                </button>
+
+                <div class="content">
+                    <p>
+                        All university students are welcome
+                        to join EcoKampus Volunteer Day.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- FAQ Question 2 -->
+            <div class="faq-item">
+
+                <button class="collapsible" type="button"
+                        aria-expanded="false">
+                    Do I need previous volunteer experience?
+                </button>
+
+                <div class="content">
+                    <p>
+                        No previous experience is required.
+                        Everyone is welcome to participate
+                        and learn together.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- FAQ Question 3 -->
+            <div class="faq-item">
+
+                <button class="collapsible" type="button"
+                        aria-expanded="false">
+                    What should I bring?
+                </button>
+
+                <div class="content">
+                    <p>
+                        Please bring a water bottle, comfortable
+                        clothing and a positive attitude.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>
+                &copy; 2026 EcoKampus Volunteer Day.
+                Protect Nature, Protect Our Future.
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
