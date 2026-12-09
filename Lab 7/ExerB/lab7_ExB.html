@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="lab7_ExB.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-dumbbell"></i>
+            <h2>Kampus<span>Fit</span></h2>
+        </div>
+
+        <ul>
+            <li>
+                <a href="#about">
+                    <i class="fa-solid fa-house"></i>
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="#coach">
+                    <i class="fa-solid fa-user"></i>
+                    Coach
+                </a>
+            </li>
+
+            <li>
+                <a href="#join">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Join
+                </a>
+            </li>
+        </ul>
+
+        <div class="sidebar-bottom">
+            <p>BUILD YOUR STRENGTH.</p>
+            <p>BUILD YOUR FUTURE.</p>
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- SECTION 1: ABOUT / HERO BANNER -->
+        <section id="about" class="hero">
+
+            <div class="hero-overlay">
+
+                <span class="hero-label">
+                    <i class="fa-solid fa-fire"></i>
+                    YOUR FITNESS JOURNEY STARTS HERE
+                </span>
+
+                <h1>
+                    STRONGER<br>
+                    <span>EVERY DAY.</span>
+                </h1>
+
+                <p>
+                    Welcome to KampusFit Club!
+                    Stay active, build confidence and become
+                    the best version of yourself.
+                </p>
+
+                <a href="#join" class="hero-button">
+                    Join Our Club
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT INFORMATION -->
+        <section class="about-section">
+
+            <div class="section-heading">
+                <span>ABOUT US</span>
+                <h2>More Than Just Fitness</h2>
+            </div>
+
+            <div class="about-content">
+
+                <div class="about-text">
+                    <p>
+                        KampusFit is a student fitness club designed
+                        to encourage a healthy and active lifestyle.
+                        We provide a friendly environment where
+                        students can exercise, learn and grow together.
+                    </p>
+                </div>
+
+                <div class="about-features">
+
+                    <div class="feature">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                        <h3>Healthy Living</h3>
+                        <p>Develop healthy daily habits.</p>
+                    </div>
+
+                    <div class="feature">
+                        <i class="fa-solid fa-users"></i>
+                        <h3>Community</h3>
+                        <p>Meet people with similar interests.</p>
+                    </div>
+
+                    <div class="feature">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h3>Stay Motivated</h3>
+                        <p>Challenge yourself and improve.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 2: COACH PROFILE -->
+        <section id="coach" class="coach-section">
+
+            <div class="section-heading">
+                <span>MEET OUR TRAINER</span>
+                <h2>Train With The Best</h2>
+            </div>
+
+            <div class="coach-card">
+
+                <div class="coach-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600"
+                    alt="Fitness training environment">
+                </div>
+
+                <div class="coach-info">
+
+                    <span class="coach-label">HEAD FITNESS COACH</span>
+
+                    <h2>Alex Morgan</h2>
+
+                    <h4>Certified Personal Trainer</h4>
+
+                    <p>
+                        Alex is passionate about helping students
+                        achieve their fitness goals. With experience
+                        in strength training and fitness programmes,
+                        Alex creates a supportive and motivating
+                        environment for every member.
+                    </p>
+
+                    <div class="social-links">
+
+                        <a href="https://www.instagram.com/"
+                        target="_blank" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="https://www.facebook.com/"
+                        target="_blank" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/"
+                        target="_blank" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+
+                    </div>
+
+                    <a href="#join" class="contact-button">
+                        Contact Our Coach
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 3: MEMBERSHIP FORM -->
+        <section id="join" class="join-section">
+
+            <div class="form-container">
+
+                <div class="form-heading">
+
+                    <span>START YOUR JOURNEY</span>
+
+                    <h2>Become A Member</h2>
+
+                    <p>
+                        Complete the form below to join
+                        the KampusFit community.
+                    </p>
+
+                </div>
+
+
+                <!-- PROGRESS BAR -->
+                <div class="progress-container">
+
+                    <div class="progress-details">
+                        <span>Form Completion</span>
+                        <span id="progress-text">0%</span>
+                    </div>
+
+                    <div class="progress-background">
+                        <div id="progress-bar"></div>
+                    </div>
+
+                </div>
+
+
+                <!-- MEMBERSHIP FORM -->
+                <form id="membership-form">
+
+                    <!-- NAME -->
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <div class="input-box">
+                            <i class="fa-solid fa-user"></i>
+
+                            <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required>
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <div class="input-box">
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            required>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHONE -->
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <div class="input-box">
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            required>
+                        </div>
+
+                    </div>
+
+
+                    <!-- PREFERRED ACTIVITY -->
+                    <div class="form-group">
+
+                        <label for="activity">
+                            Preferred Activity
+                        </label>
+
+                        <div class="input-box">
+                            <i class="fa-solid fa-dumbbell"></i>
+
+                            <select id="activity" name="activity" required>
+
+                                <option value="">
+                                    Select your activity
+                                </option>
+
+                                <option value="Gym Training">
+                                    Gym Training
+                                </option>
+
+                                <option value="Yoga">
+                                    Yoga
+                                </option>
+
+                                <option value="Cardio">
+                                    Cardio
+                                </option>
+
+                                <option value="Strength Training">
+                                    Strength Training
+                                </option>
+
+                                <option value="Group Fitness">
+                                    Group Fitness
+                                </option>
+
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <!-- SUBMIT BUTTON -->
+                    <button type="submit" id="submit-btn">
+                        Submit Membership
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <p id="success-message" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <h3>Kampus<span>Fit</span></h3>
+
+            <p>
+                Stay Active. Stay Healthy. Stay Strong.
+            </p>
+
+            <p class="copyright">
+                &copy; 2026 KampusFit Club. All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExB.js"></script>
+
+</body>
+</html>
