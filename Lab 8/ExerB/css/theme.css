@@ -1,0 +1,73 @@
+
+/* Custom Bootstrap Theme */
+:root {
+    --bs-primary: #FF5722;
+    --bs-primary-rgb: 255, 87, 34;
+    --bs-body-font-family: 'Poppins', sans-serif;
+}
+
+/* General styling */
+body {
+    font-family: var(--bs-body-font-family);
+    line-height: 1.6;
+}
+
+/* Navigation brand */
+.navbar-brand {
+    font-size: 1.4rem;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* Hero header */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url("../assets/images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 120px 20px;
+    color: white;
+}
+
+.hero-section h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+/* Product cards */
+.card {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Primary button */
+.btn-primary {
+    --bs-btn-bg: #FF5722;
+    --bs-btn-border-color: #FF5722;
+    --bs-btn-hover-bg: #E64A19;
+    --bs-btn-hover-border-color: #E64A19;
+}
+
+/* Footer */
+footer {
+    background-color: #212529;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
