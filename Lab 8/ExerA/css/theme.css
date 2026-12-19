@@ -1,0 +1,168 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap');
+
+/* Theme Variables */
+:root {
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-font-family: Arial, sans-serif;
+    --bs-body-color: #22333B;
+
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+}
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #0B3C49;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.nav-link.active {
+    color: #F2B544 !important;
+    border-bottom: 2px solid #F2B544;
+}
+
+/* Hero Carousel */
+.hero-slide {
+    height: 480px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.slide-one {
+    background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600');
+}
+
+.slide-two {
+    background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
+    url('https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1600');
+}
+
+.slide-three {
+    background-image: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
+    url('https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=1600');
+}
+
+.hero-content {
+    color: white;
+    padding: 20px;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Custom Button */
+.btn-warning {
+    background-color: #F2B544;
+    border-color: #F2B544;
+    color: #22333B;
+    font-weight: bold;
+}
+
+/* Section Styling */
+#about {
+    background-color: white;
+}
+
+#rooms {
+    background-color: #FDF6E7;
+}
+
+.divider {
+    width: 55px;
+    border: 2px solid #F2B544;
+    opacity: 1;
+}
+
+/* Room Cards */
+.card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.room-image {
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-one {
+    background-image: linear-gradient(135deg, #80c5d0, #147b91);
+}
+
+.room-two {
+    background-image: linear-gradient(135deg, #f2b544, #287c70);
+}
+
+.room-three {
+    background-image: linear-gradient(135deg, #83b8c4, #0B3C49);
+}
+
+/* FAQ */
+.accordion-button:not(.collapsed) {
+    background-color: #d8eef0;
+    color: #0B3C49;
+}
+
+/* Booking Form */
+#contact {
+    background-color: white;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #0E7490;
+    box-shadow: 0 0 0 0.25rem rgba(14, 116, 144, 0.15);
+}
+
+/* Footer */
+footer {
+    background-color: #0B3C49;
+    color: white;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #F2B544;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-slide {
+        height: 350px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+}
